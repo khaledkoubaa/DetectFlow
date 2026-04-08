@@ -1,4 +1,4 @@
-"""VisionBoard — Real-Time Object Detection & Analytics Platform.
+"""DetectFlow — Real-Time Object Detection & Analytics Platform.
 
 Launch with:  streamlit run app.py
 """
@@ -23,7 +23,7 @@ from src.utils import bgr_to_rgb, get_video_info, resize_with_aspect_ratio, crea
 # ── Page config ──────────────────────────────────────────────────────────────
 
 st.set_page_config(
-    page_title="VisionBoard",
+    page_title="DetectFlow",
     page_icon="🔍",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -31,7 +31,7 @@ st.set_page_config(
 
 # ── Sidebar ──────────────────────────────────────────────────────────────────
 
-st.sidebar.title("VisionBoard")
+st.sidebar.title("DetectFlow")
 st.sidebar.markdown("Real-time object detection & analytics")
 
 mode = st.sidebar.radio(
@@ -304,4 +304,4 @@ else:
     page_webcam()
 
 st.sidebar.markdown("---")
-st.sidebar.caption("Built with YOLOv8 + Streamlit + OpenCV")
+st.sidebar.caption("DetectFlow — Built with YOLOv8 + Streamlit + OpenCV")
